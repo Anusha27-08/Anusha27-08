@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Anusha R </h1>
+<h1 align="center">Hi 👋, I'm ANUSHA R </h1>
 
 <p align="center">
   🚀 Learning • Building • Exploring
