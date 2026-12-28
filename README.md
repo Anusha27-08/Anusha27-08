@@ -8,12 +8,16 @@
   <br>
 🎓 Pursuing 2nd year B.Tech in Artificial Intelligence and Data Science at St.Joseph's College Of Engineering,Chennai
   <br>
+  
 🤖 Exploring Artificial Intelligence and Machine Learning
   <br>
+  
 📊 Learning data preprocessing and data visualization
   <br>
+  
 💻 Practicing programming and problem-solving
   <br>
+  
 🚀 Building projects to apply what I learn
 </div>
 
@@ -21,7 +25,9 @@
 
 | Category | Technologies |
 |:---:|:---|
+
 | 💻 Programming | Python · Java · C |
+
 | 🤖 AI / ML | Machine Learning · Scikit-learn · OpenCV |
 | 📊 Data Science | Pandas · NumPy · Matplotlib |
 | ☁️ Development | Google Colab · VS Code |
@@ -29,6 +35,7 @@
 | 🔧 Dev Tools | Git · GitHub |
 
 <p align="center">
+  
   <img src="https://skillicons.dev/icons?i=python,java,c,html,css,git,github,vscode,opencv,sklearn,numpy,pandas" />
 </p>
 
@@ -51,10 +58,14 @@ Learning by contributing, collaborating, and solving real-world software problem
 
 ### ✅ 🚀Merged Pull Requests
 
-- **[#18754 — Fix Module Export Compatibility](https://github.com/KanishJebaMathewM/Truxify/pull/18754)**  
+- **[#18754 — Fix Module Export Compatibility](https://github.com/KanishJebaMathewM/Truxify/pull/18754)**
+
+- 
   Resolved a module export compatibility issue to help ensure the project script works correctly.
 
-- **[#18753 — Strengthen Order Lifecycle Error Handling](https://github.com/KanishJebaMathewM/Truxify/pull/18753)**  
+- **[#18753 — Strengthen Order Lifecycle Error Handling](https://github.com/KanishJebaMathewM/Truxify/pull/18753)**
+
+- 
   Improved error handling in the order lifecycle service to make failures easier to manage.
 
 *Every contribution is a step toward becoming a better developer.* ✨
