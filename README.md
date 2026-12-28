@@ -33,8 +33,6 @@
 </p>
 
 
-
-
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Anusha27-08&show_icons=true&theme=radical&hide_border=false&count_private=true" height="180"/>
