@@ -4,8 +4,7 @@
   🚀 Learning • Building • Exploring
 </p>
 <h2 align="left">👩‍💻 About Me</h2>
-
-  <br>
+ <br>
 🎓 Pursuing 2nd year B.Tech in Artificial Intelligence and Data Science at St.Joseph's College Of Engineering,Chennai
   <br>
   
@@ -31,12 +30,14 @@
 | 🤖 AI / ML | Machine Learning · Scikit-learn · OpenCV |
 | 📊 Data Science | Pandas · NumPy · Matplotlib |
 | ☁️ Development | Google Colab · VS Code |
+
 | 🌐 Web Development | HTML · CSS |
+
 | 🔧 Dev Tools | Git · GitHub |
 
 <p align="center">
   
-  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,git,github,vscode,opencv,sklearn,numpy,pandas" />
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,git,github,vscode,opencv,sklearn,numpy,pandas" />
 </p>
 
 
