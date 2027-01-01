@@ -5,8 +5,12 @@
 </p>
 <h2 align="left">👩‍💻 About Me</h2>
  <br>
-🎓 Pursuing 2nd year B.Tech in Artificial Intelligence and Data Science at St.Joseph's College Of Engineering,Chennai
+🎓 Pursuing 2nd year B.Tech in Artificial Intelligence and Data Science 
+
+  At St.Joseph's College Of Engineering,Chennai
+
   <br>
+
   
 🤖 Exploring Artificial Intelligence and Machine Learning
   <br>
