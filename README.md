@@ -2,13 +2,13 @@
 
 <p align="center">
   🚀 Learning • Building • Exploring
-</p>
+
 
   [![GitHub](https://img.shields.io/badge/GitHub-Anusha27--08-111827?style=for-the-badge&logo=github)](https://github.com/Anusha27-08)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/anusha-r-096093388/)
   [![Email](https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ranusha2708@gmail.com)
+</p>
 
-</div>
 <h2 align="left">👩‍💻 About Me</h2>
  <br>
 🎓 Pursuing 2nd year B.Tech in Artificial Intelligence and Data Science 
